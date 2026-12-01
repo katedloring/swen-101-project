@@ -2,9 +2,9 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: hotpink;
-    font-family: "Comic Sans MS", "Comic Sans", cursive;
-    background-image: url("images/background.webp");
+    /*background-color: hotpink;*/
+    /*font-family: "Comic Sans MS", "Comic Sans", cursive;*/
+    /*background-image: url("images/background.webp");*/
     background-blend-mode: lighten;
     font-size: 20pt;
 }
@@ -38,7 +38,7 @@ div.search > * {
 
 h1 {
     font-size: 100pt;
-    animation: growShrink 1s ease-in-out infinite;
+    /*animation: growShrink 1s ease-in-out infinite;*/
 }
 
 button a {
